@@ -3,6 +3,7 @@ import { LoginCallbackHandler, OidcClientError } from 'hds-react';
 import { useNavigate } from 'react-router';
 import Loader from './loader/Loader';
 import { captureException } from '@sentry/react';
+import { isExpectedAuthError } from '../utils/sentry';
 
 const LoginCallbackHandlerWrapper = (): React.ReactElement => {
   const navigate = useNavigate();
@@ -10,7 +11,9 @@ const LoginCallbackHandlerWrapper = (): React.ReactElement => {
     navigate('/');
   };
   const error = (e: OidcClientError | undefined) => {
-    captureException(e);
+    if (!isExpectedAuthError(e)) {
+      captureException(e);
+    }
     navigate('/authError');
   };
   return (

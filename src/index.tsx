@@ -41,6 +41,7 @@ if (window._env_.REACT_APP_SENTRY_DSN) {
     replaysOnErrorSampleRate: Number.parseFloat(
       window._env_.REACT_APP_SENTRY_REPLAYS_ON_ERROR_SAMPLE_RATE || '0'
     ),
+    ignoreErrors: ['Failed to get logout endpoint'],
     beforeSend: beforeSend,
     beforeSendTransaction: beforeSendTransaction,
   });

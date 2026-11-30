@@ -3,6 +3,7 @@ import {
   beforeSend,
   beforeSendTransaction,
   cleanSensitiveData,
+  isExpectedAuthError,
 } from './sentry';
 
 const sensitive = 'sensitive';
@@ -42,6 +43,19 @@ describe('beforeSendTransaction', () => {
         {}
       )
     ).toEqual({ extra: { data: cleanedData }, type: 'transaction' });
+  });
+});
+
+describe('isExpectedAuthError', () => {
+  it('detects expired authentication only', () => {
+    expect(
+      isExpectedAuthError({
+        message: 'SigninRedirectCallback returned an error',
+        originalError: new Error('authentication_expired'),
+      })
+    ).toBe(true);
+    expect(isExpectedAuthError({ message: 'something else' })).toBe(false);
+    expect(isExpectedAuthError(undefined)).toBe(false);
   });
 });
 
