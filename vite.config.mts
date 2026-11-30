@@ -5,7 +5,7 @@ import { thirdPartyLicenses } from '@city-of-helsinki/license-notices';
 
 import { thirdPartyLicensesConfig } from './scripts/thirdPartyLicenses.config.mts';
 import { sentryVitePlugin } from '@sentry/vite-plugin';
-import { name } from './package.json';
+import packageJson from './package.json' with { type: 'json' };
 
 export default defineConfig({
   base: '/',
@@ -18,7 +18,8 @@ export default defineConfig({
     },
     thirdPartyLicenses(thirdPartyLicensesConfig),
     sentryVitePlugin({
-      applicationKey: name,
+      silent: true,
+      applicationKey: packageJson.name,
       telemetry: false,
       sourcemaps: {
         disable: true,

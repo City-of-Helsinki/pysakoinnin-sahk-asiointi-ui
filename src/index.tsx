@@ -7,7 +7,7 @@ import './index.css';
 import './utils/i18n';
 import BrowserApp from './BrowserApp';
 import { beforeSend, beforeSendTransaction } from './utils/sentry';
-import { name } from '../package.json';
+import packageJson from '../package.json' with { type: 'json' };
 
 declare global {
   interface Window {
@@ -25,7 +25,7 @@ if (window._env_.REACT_APP_SENTRY_DSN) {
       Sentry.browserTracingIntegration(),
       Sentry.replayIntegration(),
       Sentry.thirdPartyErrorFilterIntegration({
-        filterKeys: [name],
+        filterKeys: [packageJson.name],
         behaviour: 'drop-error-if-exclusively-contains-third-party-frames',
       }),
     ],
