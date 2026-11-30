@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.27.2](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.1...pysakoinnin-sahk-asiointi-ui-v0.27.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* Barcode.tsx await copy clipboard Refs: PSA-221 ([a5a6d10](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/a5a6d102d8e69d65a3c73a81e2843319b6a43b34))
+* LoginCallback filter out expected error Refs: PSA-162 ([4f2b779](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/4f2b779493201c2ad7a67a6daff3d60c98859c46))
+* Remove unnecessary await Refs: PSA-221 ([65cdbce](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/65cdbcea73cc16143733ca2ffda07abd37782c17))
+* Sentry drop if contains third party frames Refs: PSA-162 ([6e47e91](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/6e47e91556366d6af8c76f044116477ec0666295))
+
+
+### Dependencies
+
+* Upgrade sentry deps to v11 Refs: PSA-162 ([245ac26](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/245ac2672b163238bca233729940bdf27594c1e5))
+
 ## [0.27.1](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.0...pysakoinnin-sahk-asiointi-ui-v0.27.1) (2026-11-18)
 
 
