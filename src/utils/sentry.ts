@@ -90,6 +90,14 @@ export const cleanSensitiveData = (
   return result;
 };
 
+// Expired or stale login sessions are handled by redirecting to /authError
+export const isExpectedAuthError = (
+  e: { message?: string; originalError?: Error | null } | undefined
+): boolean =>
+  /authentication_expired/.test(
+    `${e?.message ?? ''} ${e?.originalError?.message ?? ''}`
+  );
+
 export const beforeSend = (
   event: ErrorEvent,
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
