@@ -4,6 +4,8 @@ import eslint from '@nabla/vite-plugin-eslint';
 import { thirdPartyLicenses } from '@city-of-helsinki/license-notices';
 
 import { thirdPartyLicensesConfig } from './scripts/thirdPartyLicenses.config.mts';
+import { sentryVitePlugin } from '@sentry/vite-plugin';
+import { name } from './package.json';
 
 export default defineConfig({
   base: '/',
@@ -12,9 +14,19 @@ export default defineConfig({
     react(),
     {
       ...eslint(),
-      apply: 'serve'
+      apply: 'serve',
     },
     thirdPartyLicenses(thirdPartyLicensesConfig),
+    sentryVitePlugin({
+      applicationKey: name,
+      telemetry: false,
+      sourcemaps: {
+        disable: true,
+      },
+      release: {
+        create: false,
+      },
+    }),
   ] as UserConfig['plugins'],
   build: {
     outDir: './build',
@@ -23,9 +35,9 @@ export default defineConfig({
   },
   server: {
     host: true,
-    port: 3000
+    port: 3000,
   },
   preview: {
-    port: 3000
-  }
+    port: 3000,
+  },
 });

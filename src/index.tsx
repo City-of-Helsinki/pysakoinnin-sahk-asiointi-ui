@@ -7,6 +7,7 @@ import './index.css';
 import './utils/i18n';
 import BrowserApp from './BrowserApp';
 import { beforeSend, beforeSendTransaction } from './utils/sentry';
+import { name } from '../package.json';
 
 declare global {
   interface Window {
@@ -23,6 +24,10 @@ if (window._env_.REACT_APP_SENTRY_DSN) {
     integrations: [
       Sentry.browserTracingIntegration(),
       Sentry.replayIntegration(),
+      Sentry.thirdPartyErrorFilterIntegration({
+        filterKeys: [name],
+        behaviour: 'drop-error-if-exclusively-contains-third-party-frames',
+      }),
     ],
     tracesSampleRate: Number.parseFloat(
       window._env_.REACT_APP_SENTRY_TRACES_SAMPLE_RATE || '0'
