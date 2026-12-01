@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.27.3](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.2...pysakoinnin-sahk-asiointi-ui-v0.27.3) (2026-12-01)
+
+
+### Dependencies
+
+* Bump react-router from 8.3.1 to 8.5.1 ([a4f99b6](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/a4f99b698b2665a8cdd65288bf67946c38e08278))
+* Fix minimatch override pattern Refs: PSA-221 ([e39c5b5](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/e39c5b51841c717969f3ec9d69079b2dfabb4cf0))
+* Override vulnerable minimatch Refs: PSA-221 ([c22d25b](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/c22d25b1b5df050508664b2dbc1c97fb8915b4d7))
+* Patch vulnerable cross-spawn Refs: PSA-221 ([0e3f55a](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/0e3f55abf7f4bf561d141acc6d833d426881a552))
+* Remove unnecessary eslint sonar plugin Refs: PSA-221 ([207670d](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/207670d9bcf8f03dd5cc9172bdcf7ba486ee1d18))
+* Upgrade eslint plugins Refs: PSA-221 ([49c025d](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/49c025db4c9fabce1749acc98feea2049254b032))
+
 ## [0.27.2](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.1...pysakoinnin-sahk-asiointi-ui-v0.27.2) (2026-11-30)
 
 
