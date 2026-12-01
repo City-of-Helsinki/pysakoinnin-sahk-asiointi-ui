@@ -1,5 +1,4 @@
 /* eslint-disable @typescript-eslint/no-unnecessary-type-assertion */
-/* eslint-disable sonarjs/no-duplicate-string */
 import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { Controller } from 'react-hook-form';

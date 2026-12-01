@@ -4,7 +4,6 @@ import tseslint from 'typescript-eslint';
 import reactHooks from 'eslint-plugin-react-hooks';
 import importX, { createNodeResolver } from 'eslint-plugin-import-x';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
-import sonarjs from 'eslint-plugin-sonarjs';
 import globals from 'globals';
 
 const reactFiles = ['**/*.{js,jsx,ts,tsx}'];
@@ -31,7 +30,6 @@ export default [
   jsxA11y.flatConfigs.recommended,
 
   {
-    plugins: { sonarjs },
     languageOptions: {
       globals: {
         ...globals.browser,
@@ -65,8 +63,6 @@ export default [
       '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/no-unnecessary-type-assertion': 'error',
       '@typescript-eslint/no-unused-expressions': 0,
-      'sonarjs/prefer-immediate-return': 'error',
-      'sonarjs/no-duplicate-string': 'error',
       'import-x/no-namespace': 'error',
       'no-underscore-dangle': ['error', { allow: ['__typename', '_env_'] }],
       'import-x/no-named-as-default': 'off',

@@ -1,4 +1,3 @@
-/* eslint-disable sonarjs/no-duplicate-string */
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react';
 import ExtendedTextField from './ExtendedTextField';
