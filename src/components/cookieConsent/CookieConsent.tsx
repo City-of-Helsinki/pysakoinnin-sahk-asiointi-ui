@@ -1,5 +1,5 @@
 import { CookieBanner } from 'hds-react';
-import React, { FC } from 'react';
+import { FC } from 'react';
 import { useLocation } from 'react-router';
 
 const CookieConsent: FC = () => {

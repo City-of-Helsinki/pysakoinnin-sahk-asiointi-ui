@@ -1,4 +1,3 @@
-import React from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import Barcode from './Barcode';
 import i18n from '../../utils/i18n';

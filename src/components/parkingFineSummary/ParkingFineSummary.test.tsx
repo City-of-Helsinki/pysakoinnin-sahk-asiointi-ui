@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen } from '@testing-library/react';
 import { axe } from 'vitest-axe';
 import ParkingFineSummary from './ParkingFineSummary';

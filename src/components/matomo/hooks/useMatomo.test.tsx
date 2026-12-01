@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { render } from '@testing-library/react';
 // eslint-disable-next-line import-x/no-namespace
 import * as MatomoTracker from '../MatomoTracker';

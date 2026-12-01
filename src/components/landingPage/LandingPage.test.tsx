@@ -1,5 +1,4 @@
 import axios from 'axios';
-import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { axe } from 'vitest-axe';
 import { I18nextProvider } from 'react-i18next';

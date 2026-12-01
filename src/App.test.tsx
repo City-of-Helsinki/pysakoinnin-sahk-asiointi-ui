@@ -1,5 +1,5 @@
 /// <reference types="vitest/globals" />
-import React, { act } from 'react';
+import { act } from 'react';
 import { BrowserRouter } from 'react-router';
 import App from './App';
 

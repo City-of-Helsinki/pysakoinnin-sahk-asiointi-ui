@@ -1,4 +1,4 @@
-import React, { FC } from 'react';
+import { FC } from 'react';
 import { selectIsLoading } from './loadingSlice';
 import { useSelector } from 'react-redux';
 import Loader from './Loader';

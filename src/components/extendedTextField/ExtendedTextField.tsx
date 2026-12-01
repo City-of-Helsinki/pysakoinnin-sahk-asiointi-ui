@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Button, ButtonVariant, IconAngleDown, IconAngleUp } from 'hds-react';
 import { useTranslation } from 'react-i18next';
 
