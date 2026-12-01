@@ -1,4 +1,3 @@
-import React from 'react';
 import { createRoot } from 'react-dom/client';
 // eslint-disable-next-line import-x/no-namespace
 import * as Sentry from '@sentry/react';

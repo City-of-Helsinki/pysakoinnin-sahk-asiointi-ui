@@ -1,6 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable import-x/no-namespace */
-import React from 'react';
 import * as hdsReact from 'hds-react';
 import merge from 'lodash/merge';
 import { User, Profile } from 'hds-react';

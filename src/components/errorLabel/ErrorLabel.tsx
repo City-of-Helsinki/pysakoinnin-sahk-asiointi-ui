@@ -1,4 +1,3 @@
-import React from 'react';
 import { IconAlertCircleFill } from 'hds-react';
 import './ErrorLabel.css';
 

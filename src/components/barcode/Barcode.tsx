@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Button, ButtonVariant, IconCopy, Notification } from 'hds-react';
 
 import './Barcode.css';

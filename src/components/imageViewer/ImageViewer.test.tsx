@@ -1,4 +1,3 @@
-import React from 'react';
 import ImageViewer from './ImageViewer';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { axe } from 'vitest-axe';
