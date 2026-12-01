@@ -1,5 +1,7 @@
 # Minimum age for new packages before they can be used (in minutes) – 10080 min = 1 week
 minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - cross-spawn@7.1.0
 
 # For emergency security fixes, a too new version can be allowed temporarily
 # with minimumReleaseAgeExclude (e.g. `- pkg@1.2.3`). Remove the entry once the
@@ -23,4 +25,5 @@ allowBuilds:
   unrs-resolver: true
 
 overrides:
-  'minimatch@<11.0.1': '>= 11.0.1'
+  'minimatch@<11.0.1': '>=11.0.1'
+  'cross-spawn@>=7.0.0 <7.1.0': '>=7.1.0'
