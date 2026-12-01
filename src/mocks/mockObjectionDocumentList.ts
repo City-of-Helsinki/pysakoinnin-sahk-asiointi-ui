@@ -1,4 +1,3 @@
-/* eslint-disable sonarjs/no-duplicate-string */
 import { ObjectionDocument } from '../interfaces/objectionInterfaces';
 import mockDueDateDocument from './mockDueDateDocument';
 import mockRectificationForm from './mockRectificationForm';

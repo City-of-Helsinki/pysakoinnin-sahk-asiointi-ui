@@ -1,5 +1,4 @@
 /* eslint-disable @typescript-eslint/no-unnecessary-type-assertion */
-/* eslint-disable sonarjs/no-duplicate-string */
 import React from 'react';
 import { render, screen, waitFor } from '@testing-library/react';
 import { axe } from 'vitest-axe';

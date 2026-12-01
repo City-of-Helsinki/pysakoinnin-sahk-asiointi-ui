@@ -11,7 +11,6 @@ import { t } from 'i18next';
 import { mockObjectionDocumentResponse } from '../../mocks/mockObjectionDocumentList';
 import { Mocked } from 'vitest';
 import { mockAuthenticatedLoginState } from '../../utils/mockLoginHooks';
-/* eslint-disable sonarjs/no-duplicate-string */
 /* eslint-disable @typescript-eslint/no-unnecessary-type-assertion */
 
 vi.mock('axios');
