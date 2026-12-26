@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.27.4](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.3...pysakoinnin-sahk-asiointi-ui-v0.27.4) (2026-12-26)
+
+
+### Dependencies
+
+* Patch vulnerable vite Refs: PSA-230 ([bc65283](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/bc6528340a29c7269d822f372c7e53d8122548e5))
+
 ## [0.27.3](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.2...pysakoinnin-sahk-asiointi-ui-v0.27.3) (2026-12-01)
 
 
