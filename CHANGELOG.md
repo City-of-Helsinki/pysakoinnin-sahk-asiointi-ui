@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.27.4](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.3...pysakoinnin-sahk-asiointi-ui-v0.27.4) (2027-01-02)
+
+
+### Dependencies
+
+* Bump axios from 1.21.0 to 1.22.0 ([c105dec](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/c105deccbf0528051c1cf3940566bc87591b3105))
+* Bump cross-spawn from 7.1.0 to 8.0.0 ([6b3b719](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/6b3b71988d598763ca02fac45fd20c0f9212684e))
+* Bump es-toolkit from 1.52.0 to 1.54.0 ([2f8ac84](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/2f8ac84c3acb79947da5f16697a1f02697864ada))
+* Bump postcss-selector-parser from 6.1.5 to 6.1.6 ([795f1b9](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/795f1b951abd626d6c4d7d89046b47507f418f56))
+* Patch vulnerable vite Refs: PSA-230 ([bc65283](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/commit/bc6528340a29c7269d822f372c7e53d8122548e5))
+
 ## [0.27.3](https://github.com/City-of-Helsinki/pysakoinnin-sahk-asiointi-ui/compare/pysakoinnin-sahk-asiointi-ui-v0.27.2...pysakoinnin-sahk-asiointi-ui-v0.27.3) (2026-12-01)
 
 
